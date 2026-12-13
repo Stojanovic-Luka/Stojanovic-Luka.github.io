@@ -45,9 +45,134 @@ main {
 
 main > p:first-child {
   max-width: 760px;
-  margin: 0 0 2.5rem;
+  margin: 0 0 1rem;
   color: var(--color-muted);
   font-size: 1.1rem;
+}
+
+.technology-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 2.5rem;
+}
+
+.technology-badges img {
+  display: block;
+  max-width: 100%;
+  height: 28px;
+  border-radius: 5px;
+}
+
+.experience-section {
+  margin-bottom: 2.8rem;
+}
+
+.experience-section h2 {
+  margin: 0 0 1rem;
+}
+
+.experience-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  align-items: start;
+  gap: 1.1rem;
+}
+
+.experience-card {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.experience-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 30px rgba(24, 39, 75, 0.12);
+}
+
+.experience-content {
+  padding: 1.35rem;
+}
+
+.experience-eyebrow {
+  margin: 0 0 0.4rem;
+  color: var(--color-primary);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.experience-content h3 {
+  margin: 0 0 0.65rem;
+  font-size: 1.25rem;
+  line-height: 1.35;
+}
+
+.experience-content h3 span {
+  color: var(--color-muted);
+  font-size: 0.9em;
+  font-weight: 400;
+}
+
+.experience-content > p:not(.experience-eyebrow) {
+  margin: 0;
+  color: var(--color-muted);
+}
+
+.experience-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.experience-tags li {
+  padding: 0.35rem 0.65rem;
+  border-radius: 999px;
+  background: #eef2ff;
+  color: var(--color-primary-dark);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.experience-image-link {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  background: #e7ecf4;
+}
+
+.experience-image-link img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  transition: transform 200ms ease;
+}
+
+.experience-image-link:hover img {
+  transform: scale(1.03);
+}
+
+.experience-image-link span {
+  position: absolute;
+  right: 0.75rem;
+  bottom: 0.75rem;
+  padding: 0.4rem 0.65rem;
+  border-radius: 6px;
+  background: rgba(16, 26, 53, 0.9);
+  color: #ffffff;
+  font-size: 0.8rem;
 }
 
 main h2 {
